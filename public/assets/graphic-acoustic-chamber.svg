@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="a-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f2ede4"/>
+      <stop offset="55%" stop-color="#e5dfd3"/>
+      <stop offset="100%" stop-color="#cfd8d1"/>
+    </linearGradient>
+    <radialGradient id="a-glow" cx="50%" cy="46%" r="50%">
+      <stop offset="0%" stop-color="#fed488" stop-opacity="0.65"/>
+      <stop offset="55%" stop-color="#e9c176" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#003626" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="a-arch" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#003626" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#164e3b" stop-opacity="0.88"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#a-bg)"/>
+
+  <!-- Acoustic attenuation concentric arcs (<28 dB field) -->
+  <g stroke="#003626" stroke-opacity="0.14" stroke-width="1.2">
+    <circle cx="400" cy="295" r="245"/>
+    <circle cx="400" cy="295" r="195" stroke-dasharray="4 6"/>
+    <circle cx="400" cy="295" r="145"/>
+  </g>
+
+  <!-- Travertine architectural portal silhouette -->
+  <path d="M245 480 L245 255 C245 162, 315 110, 400 110 C485 110, 555 162, 555 255 L555 480 Z" fill="url(#a-arch)" stroke="#775a19" stroke-opacity="0.45" stroke-width="1.5"/>
+
+  <!-- Circadian photobiomodulation warm aura inside chamber -->
+  <circle cx="400" cy="275" r="145" fill="url(#a-glow)"/>
+
+  <!-- Acoustic timber slat ribs -->
+  <g stroke="#fed488" stroke-opacity="0.22" stroke-width="2">
+    <line x1="285" y1="185" x2="285" y2="465"/>
+    <line x1="305" y1="160" x2="305" y2="465"/>
+    <line x1="325" y1="145" x2="325" y2="465"/>
+    <line x1="475" y1="145" x2="475" y2="465"/>
+    <line x1="495" y1="160" x2="495" y2="465"/>
+    <line x1="515" y1="185" x2="515" y2="465"/>
+  </g>
+
+  <!-- Minimal sculptural zero-G pod profile -->
+  <path d="M330 375 C355 340, 385 335, 420 355 C445 370, 470 365, 485 345" stroke="#fff8f5" stroke-opacity="0.85" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <path d="M342 395 L465 395" stroke="#fed488" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Soundwave calm baseline -->
+  <path d="M130 480 L670 480" stroke="#003626" stroke-opacity="0.25" stroke-width="1.2"/>
+</svg>

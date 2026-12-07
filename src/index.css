@@ -1,0 +1,127 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    overflow-x: clip;
+    overflow-y: auto;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    overflow-x: clip;
+    background-color: #fff8f5;
+    color: #1e1b19;
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+    font-feature-settings: "kern" 1, "liga" 1;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.font-serif-luxury {
+  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  letter-spacing: -0.03em;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Apple / Aman Cinematic Frosted Glass & Atmospheric Surfaces */
+.uh-bento-light {
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(0, 53, 39, 0.08);
+  transition: border-color 0.35s ease, transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.4s ease;
+}
+
+.uh-bento-light:hover {
+  border-color: rgba(119, 90, 0, 0.25);
+  box-shadow: 0 28px 65px -20px rgba(0, 53, 39, 0.14);
+}
+
+.uh-bento-dark {
+  background: linear-gradient(180deg, rgba(0, 53, 39, 0.92) 0%, rgba(0, 32, 22, 0.96) 100%);
+  border: 1px solid rgba(254, 212, 136, 0.16);
+  transition: border-color 0.35s ease, transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.4s ease;
+}
+
+.uh-bento-dark:hover {
+  border-color: rgba(254, 212, 136, 0.42);
+  box-shadow: 0 32px 75px -20px rgba(0, 15, 10, 0.72);
+}
+
+.glass-panel-light {
+  background: rgba(255, 248, 245, 0.78);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(0, 53, 39, 0.1);
+}
+
+.glass-panel-dark {
+  background: rgba(0, 32, 22, 0.68);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes flow-dash {
+  to {
+    stroke-dashoffset: -48;
+  }
+}
+
+.animate-circuit-flow {
+  stroke-dasharray: 8 16;
+  animation: flow-dash 1.8s linear infinite;
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 0.45s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes float-slow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes float-delayed {
+  0%, 100% {
+    transform: translateY(0px) rotate(var(--tw-rotate, 0deg));
+  }
+  50% {
+    transform: translateY(-8px) rotate(var(--tw-rotate, 0deg));
+  }
+}
+
+.animate-float-slow {
+  animation: float-slow 6s ease-in-out infinite;
+}
+
+.animate-float-delayed {
+  animation: float-delayed 7.5s ease-in-out 1.2s infinite;
+}
